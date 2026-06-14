@@ -1,0 +1,106 @@
+:root {
+    --cor-principal:#f4c5ce;
+    --cor-hover:#f8d8de;
+    --cor-voltar:#f1afbb;
+    --cor-texto:#5F8A42;
+    --bg-image: url('../imagens/Fundo.png');
+    --cor-fundo:#f37a8d;
+}
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: var(--bg-image);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: var(--cor-fundo); /* Fundo reserva caso a imagem falhe */
+    scroll-behavior: smooth;
+}
+
+header {
+   /*background-color: var(--cor-fundo);*/
+   color: var(--cor-principal);
+   text-align: center;
+   padding: 15px 30px;
+   position: sticky;
+   top: 0;
+   z-index: 1000;
+}
+
+header h1 {
+   color: var(--cor-fundo);
+}
+
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+body {
+    font-family: Kristen ITC, Helvetica, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-fundo);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+nav a {
+    color: var(--cor-fundo);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--cor-hover) !important;
+}
+
+.voltar {
+    text-decoration: none;
+    color: var(--cor-principal);
+    font-weight: bold;
+    transition: o.3;
+}
+
+.voltar:hover {
+    color: var(--cor-voltar);
+}
+
+footer {
+    background-color: var(--cor-fundo);
+    color: var(--cor-principal);
+    text-align: center;
+    padding: 20px;
+}
+
+.container-menu {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.5rem;
+}
+
+
+
+.card {
+   background-color: var(--cor-fundo);
+   margin-bottom: 40px;
+   padding: 30px;
+   border-radius: 12px;
+   box-shadow: 0 0 10px var(--cor-texto);
+}
+
+.card h2 {
+    color: var(--cor-principal);
+    margin-bottom: 20px;
+}
+
+
